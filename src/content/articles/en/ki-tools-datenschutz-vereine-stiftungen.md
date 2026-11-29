@@ -3,6 +3,7 @@ title: "AI tools and the FADP in associations and foundations"
 description: "Swiss data protection law applies to ChatGPT, Copilot & co. with no nonprofit exemption. What boards need to settle — with a checklist."
 question: "May associations and foundations use AI tools with personal data?"
 datePublished: "2026-09-16"
+dateModified: "2026-11-29"
 tags: [Data protection, FADP, Nonprofit]
 ---
 
@@ -28,7 +29,7 @@ In an association, the board is responsible: the FDPIC states that compliance wi
 
 When an organisation uses a provider's AI tool for personal data, it transfers the processing to a processor. That is permitted if the data are processed only in the way the organisation itself would be allowed to, and if it satisfies itself that the provider guarantees data security ([Art. 9 FADP](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9)). Anyone who disregards this intentionally risks a fine of up to CHF 250,000 under [Art. 61(b) FADP](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_61).
 
-This is exactly where private and business accounts differ (as at September 2026):
+This is exactly where private and business accounts differ (as at November 2026):
 
 - **ChatGPT:** In private accounts (Free, Plus, Pro), OpenAI may use inputs for model training by default unless the user opts out ([OpenAI](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance)). In ChatGPT Business, Enterprise and the API this is not the default, and OpenAI offers a data processing addendum for them ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)).
 - **Microsoft Copilot Chat:** Enterprise data protection applies only when signed in with the organisation's account (Microsoft Entra), not with a personal Microsoft account ([Microsoft](https://learn.microsoft.com/en-us/copilot/faq)). Note: Copilot surfaces every file a person has read access to — overly broad sharing becomes visible this way.
@@ -47,9 +48,9 @@ Two duties follow:
 
 ## Data abroad: not all of the US is the same
 
-Most AI tools process data in the EU or the US. Under Swiss law, EU states are countries with adequate data protection. Since 15 September 2024, the US counts as adequate only for companies certified under the Swiss-U.S. Data Privacy Framework ([Annex 1 DPO](https://www.fedlex.admin.ch/eli/cc/2022/568/de#annex_1)). The [register](https://www.dataprivacyframework.gov/list) lists Microsoft and Google, but not OpenAI (as at 16 September 2026). Swiss customers conclude their contract with OpenAI Ireland; OpenAI bases onward transfers outside Europe on standard contractual clauses.
+Most AI tools process data in the EU or the US. Under Swiss law, EU states are countries with adequate data protection. Since 15 September 2024, the US counts as adequate only for companies certified under the Swiss-U.S. Data Privacy Framework ([Annex 1 DPO](https://www.fedlex.admin.ch/eli/cc/2022/568/de#annex_1)). The [register](https://www.dataprivacyframework.gov/list) lists Microsoft and Google (as at 29 November 2026). OpenAI states that it bases transfers from Switzerland and the EEA on standard contractual clauses rather than on the framework. Swiss customers conclude their contract with OpenAI Ireland; OpenAI bases onward transfers outside Europe on standard contractual clauses.
 
-A Switzerland-only data region is the exception. OpenAI offers a «Europe including Switzerland» region for Enterprise, Edu and the API. Microsoft includes Switzerland in the EU Data Boundary and stores Copilot interactions in Switzerland for tenants located in Switzerland; the processing itself is not necessarily confined to Switzerland. Google Workspace offers data regions for the US or the EU.
+A Switzerland-only data region is the exception. OpenAI offers a «Europe including Switzerland» region for Enterprise, Edu and the API. Microsoft includes Switzerland in the EU Data Boundary. For tenants located in Switzerland, storage of Copilot interactions in Switzerland can be committed; since September 2026 an admin-centre setting ("Store Microsoft 365 customer data in-country") controls this and takes effect on 14 December 2026. If it is off, Microsoft may store data regionally within the EU Data Boundary. The processing itself is not necessarily confined to Switzerland. Google Workspace offers data regions for the US or the EU.
 
 ## Transparency towards members, donors and clients
 
@@ -59,7 +60,7 @@ Two special cases deserve attention. Anyone operating a chatbot must, according 
 
 ## And the Swiss AI act?
 
-Switzerland does not yet have an AI act of its own. On 12 February 2025, the Federal Council decided to ratify the [Council of Europe's AI Convention](https://www.admin.ch/de/nsb?id=104110); according to the Federal Council, its scope covers primarily state actors. A consultation draft has been announced for the end of 2026 and had not yet been opened as at 16 September 2026 ([Federal Office of Justice](https://www.bj.admin.ch/de/kuenstliche-intelligenz)). For associations and foundations, the FADP therefore remains the framework that counts — supplemented by the EU AI Act as soon as AI outputs are used in the EU (see [EU AI Act: what applies to Swiss nonprofits?](/en/wissen/eu-ai-act-schweizer-npos)).
+Switzerland does not yet have an AI act of its own. On 12 February 2025, the Federal Council decided to ratify the [Council of Europe's AI Convention](https://www.admin.ch/de/nsb?id=104110); according to the Federal Council, its scope covers primarily state actors. According to FOCOM, the consultation is planned for spring 2027 and had not yet been opened as at 29 November 2026 ([FOCOM](https://www.bakom.admin.ch/de/kuenstliche-intelligenz)). For associations and foundations, the FADP therefore remains the framework that counts — supplemented by the EU AI Act as soon as AI outputs are used in the EU (see [EU AI Act: what applies to Swiss nonprofits?](/en/wissen/eu-ai-act-schweizer-npos)).
 
 ## What boards and foundation boards should do now
 
@@ -73,4 +74,4 @@ Switzerland does not yet have an AI act of its own. On 12 February 2025, the Fed
 
 These points are part of the supreme body's oversight duty — the questions a board should put to management on this are set out in [AI literacy in the boardroom](/en/wissen/ki-strategie-verwaltungsrat). If you would like to set clear guardrails for AI use in your organisation, [arrange a free initial consultation](/en/booking).
 
-_This article provides general guidance and does not constitute legal advice. Provider information as at 16 September 2026 — terms and certifications may change._
+_This article provides general guidance and does not constitute legal advice. Provider information as at 29 November 2026 — terms and certifications may change._
