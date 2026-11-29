@@ -3,7 +3,7 @@ title: "EU AI Act: Was gilt für Schweizer NPOs?"
 description: "Ja — potenziell. Der EU AI Act greift bei Schweizer NPOs über seine extraterritoriale Wirkung, sobald KI-Ergebnisse in der EU genutzt werden."
 question: "Gilt der EU AI Act auch für Schweizer NPOs?"
 datePublished: "2026-07-11"
-dateModified: "2026-08-21"
+dateModified: "2026-11-29"
 tags: [EU AI Act, Compliance, NPO]
 ---
 
@@ -15,7 +15,7 @@ Ja — unter Umständen. Der EU AI Act ([Verordnung (EU) 2024/1689](https://eur-
 - **Vier Risikoklassen:** Von «unzulässig» (verboten) über «hoch» und «begrenzt» (Transparenz) bis «minimal». Die Pflichten richten sich nach der Risikoklasse, nicht nach der eingesetzten Technologie.
 - **Fristen verschoben:** Der Digital Omnibus (Juni 2026) hat die Hochrisiko-Pflichten von August 2026 auf Dezember 2027 verschoben. Verbote und AI-Kompetenz gelten aber bereits seit Februar 2025.
 - **Art. 4 abgeschwächt:** Die [Verordnung (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32026R1744) hat die AI-Kompetenzpflicht per 27. Juli 2026 neu gefasst — sie ist heute eine Bemühens-, keine Erfolgspflicht.
-- **Schweiz separat:** Kein EU-Recht, aber revDSG heute — und eine Vernehmlassungsvorlage zur Umsetzung der Europarats-KI-Konvention ist bis Ende 2026 angekündigt.
+- **Schweiz separat:** Kein EU-Recht, aber revDSG heute — und die Vernehmlassung zur Umsetzung der Europarats-KI-Konvention ist für Frühling 2027 vorgesehen.
 
 ## Wann der EU AI Act Schweizer Organisationen trifft
 
@@ -38,14 +38,14 @@ Der AI Act reguliert nicht Technologien, sondern Risiken. Er kennt vier Stufen �
 - **Begrenztes Risiko (Art. 50):** Transparenzpflichten. Wer mit einem Chatbot spricht oder KI-generierte Inhalte sieht, muss das erkennen können.
 - **Minimales Risiko:** Der Grossteil der Anwendungen — etwa Spamfilter oder Textvorschläge. Keine klassenspezifischen Pflichten, freiwillige Standards sind aber empfohlen. Die AI-Kompetenzpflicht nach Art. 4 gilt unabhängig von der Risikoklasse und damit auch hier.
 
-## Der Zeitplan — Stand Juli 2026
+## Der Zeitplan — Stand November 2026
 
 Die Verordnung ist am 1. August 2024 in Kraft getreten und wird in Stufen anwendbar. Der viel zitierte Stichtag 2. August 2026 hat inzwischen an Schärfe verloren: Mit dem [Digital Omnibus](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/), den der Rat der EU am 29. Juni 2026 endgültig verabschiedet hat, wurden die Pflichten für Hochrisiko-Systeme nach hinten verschoben.
 
 - **Seit 2. Februar 2025:** Verbotene Praktiken (Art. 5) und die Pflicht zur AI-Kompetenz (Art. 4) gelten.
 - **Seit 27. Juli 2026:** Art. 4 gilt in der neu gefassten, abgeschwächten Fassung (siehe unten).
 - **Seit 2. August 2025:** Pflichten für KI-Modelle mit allgemeinem Verwendungszweck (GPAI).
-- **Ab 2. August 2026:** Transparenzpflichten nach Art. 50 (Chatbots, KI-generierte Inhalte). Diese Frist bleibt bestehen.
+- **Ab 2. August 2026:** Transparenzpflichten nach Art. 50 (Chatbots, KI-generierte Inhalte). Diese Frist bleibt bestehen; für bereits vor dem 2. August 2026 angebotene Systeme, die synthetische Inhalte erzeugen, gilt die Kennzeichnungspflicht nach Art. 50 Abs. 2 erst ab 2. Dezember 2026.
 - **Neu ab 2. Dezember 2027:** Pflichten für eigenständige Hochrisiko-Systeme (Anhang III) — verschoben von August 2026.
 - **Ab 2. August 2028:** Hochrisiko-Systeme, die in regulierte Produkte eingebettet sind (Anhang I).
 
@@ -61,7 +61,7 @@ Aus der Erfolgspflicht ist damit eine Bemühenspflicht geworden. Praktisch heiss
 
 Die Schweiz ist kein EU-Mitglied — der AI Act gilt hier nicht als solcher. Massgeblich ist heute das [revidierte Datenschutzgesetz (revDSG)](https://www.fedlex.admin.ch/eli/cc/2022/491/de), in Kraft seit September 2023. Es gilt für jede Bearbeitung von Personendaten durch KI-Systeme: Transparenz, Bearbeitungsverzeichnis und, bei automatisierten Einzelentscheidungen, besondere Informationspflichten.
 
-Eine eigene Schweizer KI-Regulierung nimmt Form an. Der Bundesrat hat am 12. Februar 2025 entschieden, die [KI-Konvention des Europarats](https://www.bj.admin.ch/de/kuenstliche-intelligenz) zu ratifizieren; das Bundesamt für Justiz erarbeitet dazu bis Ende 2026 eine Vernehmlassungsvorlage, die Transparenz, Datenschutz, Nichtdiskriminierung und Aufsicht adressieren soll. Die Schweiz setzt dabei auf einen [sektorspezifischen Ansatz](https://www.bakom.admin.ch/de/kuenstliche-intelligenz) statt auf ein umfassendes horizontales Gesetz nach EU-Vorbild.
+Eine eigene Schweizer KI-Regulierung nimmt Form an. Der Bundesrat hat am 12. Februar 2025 entschieden, die [KI-Konvention des Europarats](https://www.bakom.admin.ch/de/kuenstliche-intelligenz) zu ratifizieren; das EJPD (Bundesamt für Justiz) erarbeitet dazu zusammen mit dem UVEK (BAKOM) und dem EDA eine Vernehmlassungsvorlage, die Transparenz, Datenschutz, Nichtdiskriminierung und Aufsicht adressieren soll; die Vernehmlassung ist für Frühling 2027 vorgesehen. Die Schweiz setzt dabei auf einen [sektorspezifischen Ansatz](https://www.bakom.admin.ch/de/kuenstliche-intelligenz) statt auf ein umfassendes horizontales Gesetz nach EU-Vorbild.
 
 Für die Praxis heisst das: Der EU AI Act taugt als De-facto-Referenzrahmen. Wer heute seine Systeme an dessen Risikoklassen ausrichtet, erfüllt nicht nur mögliche EU-Pflichten, sondern ist auch auf die kommende Schweizer Regulierung gut vorbereitet.
 

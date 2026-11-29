@@ -3,7 +3,7 @@ title: "EU AI Act: What applies to Swiss nonprofits?"
 description: "Yes — potentially. The EU AI Act reaches Swiss nonprofits through its extraterritorial effect whenever AI outputs are used in the EU."
 question: "Does the EU AI Act apply to Swiss nonprofits?"
 datePublished: "2026-07-11"
-dateModified: "2026-08-21"
+dateModified: "2026-11-29"
 tags: [EU AI Act, Compliance, NPO]
 ---
 
@@ -15,7 +15,7 @@ Yes — in certain circumstances. The EU AI Act ([Regulation (EU) 2024/1689](htt
 - **Four risk classes:** From "unacceptable" (prohibited) through "high" and "limited" (transparency) to "minimal". The obligations follow the risk class, not the technology deployed.
 - **Deadlines shifted:** The Digital Omnibus (June 2026) moved the high-risk obligations from August 2026 to December 2027. The prohibitions and AI literacy, however, have applied since February 2025.
 - **Art. 4 weakened:** [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1744) recast the AI literacy obligation with effect from 27 July 2026 — it is now an obligation of effort, not of result.
-- **Switzerland separate:** Not EU law, but the revDSG today — and a consultation draft implementing the Council of Europe AI Convention is announced for the end of 2026.
+- **Switzerland separate:** Not EU law, but the revDSG today — and the consultation on implementing the Council of Europe AI Convention is planned for spring 2027.
 
 ## When the EU AI Act affects Swiss organisations
 
@@ -38,14 +38,14 @@ The AI Act regulates risks, not technologies. It distinguishes four levels — t
 - **Limited risk (Art. 50):** Transparency obligations. Anyone speaking to a chatbot or viewing AI-generated content must be able to recognise this.
 - **Minimal risk:** The vast majority of applications — such as spam filters or text suggestions. No class-specific obligations, though voluntary standards are recommended. The AI literacy obligation under Art. 4 applies regardless of risk class, and so applies here too.
 
-## The timeline — as of July 2026
+## The timeline — as of November 2026
 
 The Regulation entered into force on 1 August 2024 and becomes applicable in stages. The much-cited deadline of 2 August 2026 has since lost some of its bite: with the [Digital Omnibus](https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/), which the Council of the EU finally adopted on 29 June 2026, the obligations for high-risk systems were pushed back.
 
 - **Since 2 February 2025:** Prohibited practices (Art. 5) and the AI literacy obligation (Art. 4) apply.
 - **Since 27 July 2026:** Art. 4 applies in its recast, weakened form (see below).
 - **Since 2 August 2025:** Obligations for general-purpose AI models (GPAI).
-- **From 2 August 2026:** Transparency obligations under Art. 50 (chatbots, AI-generated content). This deadline stands.
+- **From 2 August 2026:** Transparency obligations under Art. 50 (chatbots, AI-generated content). This deadline stands; for systems that generate synthetic content and were already on the market before 2 August 2026, the marking obligation under Art. 50(2) applies only from 2 December 2026.
 - **Now from 2 December 2027:** Obligations for standalone high-risk systems (Annex III) — postponed from August 2026.
 - **From 2 August 2028:** High-risk systems embedded in regulated products (Annex I).
 
@@ -61,7 +61,7 @@ An obligation of result has thus become an obligation of effort. In practice: yo
 
 Switzerland is not an EU member — the AI Act does not apply here as such. What governs today is the [revised Data Protection Act (revDSG)](https://www.fedlex.admin.ch/eli/cc/2022/491/de), in force since September 2023. It applies to any processing of personal data by AI systems: transparency, a record of processing activities and, for automated individual decisions, specific information obligations.
 
-A dedicated Swiss AI regulation is taking shape. On 12 February 2025, the Bundesrat (Federal Council) decided to ratify the [Council of Europe AI Convention](https://www.bj.admin.ch/de/kuenstliche-intelligenz); to that end, the Bundesamt für Justiz (Federal Office of Justice) is preparing a consultation draft by the end of 2026, intended to address transparency, data protection, non-discrimination and oversight. In doing so, Switzerland is opting for a [sector-specific approach](https://www.bakom.admin.ch/de/kuenstliche-intelligenz) rather than a comprehensive horizontal law along EU lines.
+A dedicated Swiss AI regulation is taking shape. On 12 February 2025, the Bundesrat (Federal Council) decided to ratify the [Council of Europe AI Convention](https://www.bakom.admin.ch/de/kuenstliche-intelligenz); to that end, the EJPD (Federal Office of Justice), together with the UVEK (FOCOM) and the FDFA, is preparing a consultation draft intended to address transparency, data protection, non-discrimination and oversight; the consultation is planned for spring 2027. In doing so, Switzerland is opting for a [sector-specific approach](https://www.bakom.admin.ch/de/kuenstliche-intelligenz) rather than a comprehensive horizontal law along EU lines.
 
 For practical purposes, this means: the EU AI Act serves as a de facto reference framework. Anyone who aligns their systems today with its risk classes not only meets potential EU obligations but is also well prepared for the forthcoming Swiss regulation.
 

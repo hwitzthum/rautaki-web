@@ -3,6 +3,7 @@ title: "KI-Tools und Datenschutz (nDSG) in Vereinen und Stiftungen"
 description: "Das Datenschutzgesetz gilt ohne NPO-Ausnahme auch für ChatGPT, Copilot & Co. Was Vorstände und Stiftungsräte klären müssen — mit Checkliste."
 question: "Dürfen Vereine und Stiftungen KI-Tools mit Personendaten nutzen?"
 datePublished: "2026-09-16"
+dateModified: "2026-11-29"
 tags: [Datenschutz, nDSG, NPO]
 ---
 
@@ -28,7 +29,7 @@ Verantwortlich ist im Verein der Vorstand: «Die Zuständigkeit für die Einhalt
 
 Nutzt eine Organisation ein KI-Tool eines Anbieters für Personendaten, überträgt sie die Bearbeitung einem Auftragsbearbeiter. Das ist zulässig, wenn die Daten nur so bearbeitet werden, wie die Organisation es selbst dürfte, und wenn sie sich vergewissert, dass der Anbieter die Datensicherheit gewährleistet ([Art. 9 DSG](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_9)). Wer das vorsätzlich missachtet, riskiert nach [Art. 61 lit. b DSG](https://www.fedlex.admin.ch/eli/cc/2022/491/de#art_61) eine Busse bis CHF 250 000.
 
-Genau hier liegt der Unterschied zwischen privaten und geschäftlichen Konten (Stand September 2026):
+Genau hier liegt der Unterschied zwischen privaten und geschäftlichen Konten (Stand November 2026):
 
 - **ChatGPT:** In privaten Konten (Free, Plus, Pro) kann OpenAI Eingaben standardmässig für das Training nutzen, sofern die Nutzerin nicht widerspricht ([OpenAI](https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance)). In ChatGPT Business, Enterprise und der API gilt das per Default nicht, und OpenAI bietet dafür einen Auftragsbearbeitungsvertrag an ([OpenAI Enterprise Privacy](https://openai.com/enterprise-privacy/)).
 - **Microsoft Copilot Chat:** Den Schutz für Unternehmensdaten gibt es nur bei Anmeldung mit dem Organisationskonto (Microsoft Entra), nicht mit einem privaten Microsoft-Konto ([Microsoft](https://learn.microsoft.com/en-us/copilot/faq)). Achtung: Copilot zeigt alle Dateien, auf die eine Person Leserechte hat — zu weit gefasste Freigaben werden so sichtbar.
@@ -47,9 +48,9 @@ Zwei Pflichten hängen daran:
 
 ## Daten ins Ausland: USA ist nicht gleich USA
 
-Die meisten KI-Tools verarbeiten Daten in der EU oder in den USA. Die EU-Staaten gelten nach Schweizer Recht als Länder mit angemessenem Datenschutz. Die USA gelten seit dem 15. September 2024 nur als angemessen für Unternehmen, die nach dem Swiss-U.S. Data Privacy Framework zertifiziert sind ([Anhang 1 DSV](https://www.fedlex.admin.ch/eli/cc/2022/568/de#annex_1)). Im [Register](https://www.dataprivacyframework.gov/list) sind Microsoft und Google gelistet, OpenAI nicht (Stand 16. September 2026). Schweizer Kunden schliessen den Vertrag mit OpenAI Ireland; Weitergaben ausserhalb Europas stützt OpenAI auf Standardvertragsklauseln.
+Die meisten KI-Tools verarbeiten Daten in der EU oder in den USA. Die EU-Staaten gelten nach Schweizer Recht als Länder mit angemessenem Datenschutz. Die USA gelten seit dem 15. September 2024 nur als angemessen für Unternehmen, die nach dem Swiss-U.S. Data Privacy Framework zertifiziert sind ([Anhang 1 DSV](https://www.fedlex.admin.ch/eli/cc/2022/568/de#annex_1)). Im [Register](https://www.dataprivacyframework.gov/list) sind Microsoft und Google gelistet (Stand 29. November 2026). OpenAI stützt Datenübermittlungen aus der Schweiz und dem EWR nach eigenen Angaben auf Standardvertragsklauseln und nicht auf das Framework. Schweizer Kunden schliessen den Vertrag mit OpenAI Ireland; Weitergaben ausserhalb Europas stützt OpenAI auf Standardvertragsklauseln.
 
-Eine reine Schweizer Datenregion ist die Ausnahme. OpenAI bietet eine Region «Europa inklusive Schweiz» für Enterprise, Edu und die API an. Microsoft zählt die Schweiz zur EU Data Boundary und speichert Copilot-Interaktionen für Tenants mit Standort Schweiz in der Schweiz; die Verarbeitung selbst ist nicht zwingend auf die Schweiz beschränkt. Google Workspace bietet Datenregionen für die USA oder die EU an.
+Eine reine Schweizer Datenregion ist die Ausnahme. OpenAI bietet eine Region «Europa inklusive Schweiz» für Enterprise, Edu und die API an. Microsoft zählt die Schweiz zur EU Data Boundary. Für Tenants mit Standort Schweiz kann die Speicherung von Copilot-Interaktionen in der Schweiz zugesichert werden; seit September 2026 steuert das eine Einstellung im Admin-Center («Store Microsoft 365 customer data in-country»), die am 14. Dezember 2026 wirksam wird. Ist sie aus, darf Microsoft Daten regional innerhalb der EU Data Boundary speichern. Die Verarbeitung selbst ist nicht zwingend auf die Schweiz beschränkt. Google Workspace bietet Datenregionen für die USA oder die EU an.
 
 ## Transparenz gegenüber Mitgliedern, Spendern und Klienten
 
@@ -59,7 +60,7 @@ Zwei Sonderfälle verdienen Aufmerksamkeit. Wer einen Chatbot betreibt, muss lau
 
 ## Und das Schweizer KI-Gesetz?
 
-Ein eigenes KI-Gesetz hat die Schweiz noch nicht. Der Bundesrat hat am 12. Februar 2025 entschieden, die [KI-Konvention des Europarats](https://www.admin.ch/de/nsb?id=104110) zu ratifizieren; in ihren Geltungsbereich fallen laut Bundesrat in erster Linie staatliche Akteure. Eine Vernehmlassungsvorlage ist bis Ende 2026 angekündigt und war am 16. September 2026 noch nicht eröffnet ([Bundesamt für Justiz](https://www.bj.admin.ch/de/kuenstliche-intelligenz)). Für Vereine und Stiftungen bleibt das DSG damit der massgebliche Rahmen — ergänzt um den EU AI Act, sobald KI-Ergebnisse in der EU genutzt werden (siehe [EU AI Act: Was gilt für Schweizer NPOs?](/wissen/eu-ai-act-schweizer-npos)).
+Ein eigenes KI-Gesetz hat die Schweiz noch nicht. Der Bundesrat hat am 12. Februar 2025 entschieden, die [KI-Konvention des Europarats](https://www.admin.ch/de/nsb?id=104110) zu ratifizieren; in ihren Geltungsbereich fallen laut Bundesrat in erster Linie staatliche Akteure. Die Vernehmlassung ist laut BAKOM für Frühling 2027 vorgesehen und war am 29. November 2026 noch nicht eröffnet ([BAKOM](https://www.bakom.admin.ch/de/kuenstliche-intelligenz)). Für Vereine und Stiftungen bleibt das DSG damit der massgebliche Rahmen — ergänzt um den EU AI Act, sobald KI-Ergebnisse in der EU genutzt werden (siehe [EU AI Act: Was gilt für Schweizer NPOs?](/wissen/eu-ai-act-schweizer-npos)).
 
 ## Was Vorstände und Stiftungsräte jetzt tun sollten
 
@@ -73,4 +74,4 @@ Ein eigenes KI-Gesetz hat die Schweiz noch nicht. Der Bundesrat hat am 12. Febru
 
 Diese Punkte gehören zur Aufsichtsaufgabe des obersten Organs — welche Fragen ein Gremium dazu der Geschäftsleitung stellen sollte, zeigt der Beitrag [KI-Kompetenz im Verwaltungsrat](/wissen/ki-strategie-verwaltungsrat). Wenn Sie klare Leitplanken für den KI-Einsatz in Ihrer Organisation festlegen möchten, [vereinbaren Sie ein kostenloses Erstgespräch](/booking).
 
-_Dieser Beitrag bietet eine fachliche Einordnung und ersetzt keine Rechtsberatung. Anbieterangaben: Stand 16. September 2026 — Bedingungen und Zertifizierungen können sich ändern._
+_Dieser Beitrag bietet eine fachliche Einordnung und ersetzt keine Rechtsberatung. Anbieterangaben: Stand 29. November 2026 — Bedingungen und Zertifizierungen können sich ändern._
