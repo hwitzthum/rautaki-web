@@ -13,7 +13,7 @@ export const dynamic = "force-static";
 
 const content = `# Rautaki
 
-> Rautaki ist eine Schweizer KI-Strategieberatung für Verwaltungsräte und Geschäftsleitungen, mit Schwerpunkt NPO, Sozialwesen und öffentlicher Sektor — von der Standortbestimmung bis zur Umsetzung. Sitz in Kilchberg ZH, Schweiz. Website auf Deutsch (primär) und Englisch (https://www.rautaki.ch/en, siehe «English» unten).
+> Rautaki ist eine Schweizer KI-Strategieberatung für Verwaltungsräte und Geschäftsleitungen, mit Schwerpunkt NPO, Sozialwesen und öffentlicher Sektor — von der Standortbestimmung bis zur Umsetzung. Ebenso berät Rautaki KMU. Sitz in Kilchberg ZH, Schweiz. Website auf Deutsch (primär) und Englisch (https://www.rautaki.ch/en, siehe «English» unten).
 
 Rautaki (te reo Māori für «Strategie») wurde von Harry Witzthum gegründet —
 Doktor der Philosophie, Diplomierter Verbands- und NPO-Manager VMI, langjährige
@@ -78,7 +78,7 @@ akkreditierten CAS-Programmen zu KI-Strategie und KI-Transformation.
 
 ## English
 
-Rautaki is a Swiss AI strategy consultancy for boards and senior management, with a focus on non-profits, the social sector and the public sector — strategic vision, ongoing sparring and hands-on AI mentoring from use-case prioritisation to production. Based in Kilchberg ZH, Switzerland; German- and English-speaking.
+Rautaki is a Swiss AI strategy consultancy for boards and senior management, with a focus on non-profits, the social sector and the public sector — strategic vision, ongoing sparring and hands-on AI mentoring from use-case prioritisation to production. Rautaki also advises SMEs. Based in Kilchberg ZH, Switzerland; German- and English-speaking.
 
 - [Home](https://www.rautaki.ch/en): AI strategy for Swiss non-profits and boards
 - [Services](https://www.rautaki.ch/en/services): Strategic Vision, Consultancy & Sparring, AI Mentoring — with transparent rates (consulting day from CHF 3,500)
