@@ -76,7 +76,7 @@ export const home = {
       },
       {
         title: "Zuhause, wo Wirkung zählt",
-        body: "Schweizer NPOs, Verbände, Sozial- und öffentlicher Sektor: Wir kennen Organisationen, in denen jeder Franken doppelt begründet sein muss — und KI trotzdem wirken soll.",
+        body: "Schweizer NPOs, Verbände, Sozial- und öffentlicher Sektor: Wir kennen Organisationen, in denen jeder Franken doppelt begründet sein muss — und KI trotzdem wirken soll. Denselben Weg gehen wir mit KMU.",
       },
     ],
   },

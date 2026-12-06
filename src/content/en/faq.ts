@@ -15,7 +15,7 @@ export const faq = {
     {
       question: "Who is ‘Rautaki’ aimed at?",
       answer:
-        "For boards of directors, executive management and management teams who make far-reaching decisions involving AI — particularly in the NPO, social and public sectors.",
+        "For boards of directors, executive management and management teams who make far-reaching decisions involving AI — particularly in the NPO, social and public sectors, as well as in SMEs.",
     },
     {
       question: "How much does AI consultancy cost at Rautaki?",

@@ -3,8 +3,9 @@
 // every fact is verified against published site content (pricing table,
 // booking page, /about, llms.txt). Derived from docs/faq-draft.md with the
 // open [BITTE PRÜFEN] points resolved:
-// - KMU: no longer named as audience since GEO P9.2 (2026-09-16) — positioning
-//   is NPO, social and public sector, consistent across all surfaces.
+// - KMU: removed in GEO P9.2 (2026-09-16), re-added 2026-12-06 as a secondary
+//   audience. The core sentence stays NPO, social and public sector; KMU/SMEs
+//   are named only where the audience is described (home, services, FAQ, llms).
 // - Region: Switzerland only — every surface asserts areaServed CH; the
 //   draft's "Deutschland und Österreich" had no verified source.
 // - Institution: ikf is publicly named on /about, so it is safe here.
@@ -21,7 +22,7 @@ export const faq = {
     {
       question: "Für wen ist Rautaki das richtige Angebot?",
       answer:
-        "Für Verwaltungsräte, Geschäftsleitungen und Führungsteams, die KI-Entscheide mit hoher Tragweite treffen — insbesondere im NPO-, Sozial- und öffentlichen Sektor.",
+        "Für Verwaltungsräte, Geschäftsleitungen und Führungsteams, die KI-Entscheide mit hoher Tragweite treffen — insbesondere im NPO-, Sozial- und öffentlichen Sektor, ebenso in KMU.",
     },
     {
       question: "Was kostet KI-Beratung bei Rautaki?",

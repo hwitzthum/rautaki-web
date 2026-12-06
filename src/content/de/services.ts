@@ -62,7 +62,7 @@ export const services = {
   heroLabel: "Unsere Leistungen",
   heroTitle: "Strategie, Beratung und Umsetzung für das *KI-Zeitalter*",
   heroDescription:
-    "Drei Leistungsbereiche, die Führungsteams dabei unterstützen, Richtung zu setzen, Risiken zu steuern und KI-Initiativen von der Idee zur organisationalen Fähigkeit zu entwickeln. Mit transparenten Tarifen, der Option auf akkreditierte Weiterbildung — und besonderer Erfahrung im NPO-, Sozial- und öffentlichen Sektor.",
+    "Drei Leistungsbereiche, die Führungsteams dabei unterstützen, Richtung zu setzen, Risiken zu steuern und KI-Initiativen von der Idee zur organisationalen Fähigkeit zu entwickeln. Mit transparenten Tarifen, der Option auf akkreditierte Weiterbildung — und besonderer Erfahrung im NPO-, Sozial- und öffentlichen Sektor, ebenso für KMU.",
   overview: {
     label: "Was wir tun",
     heading: "Drei Leistungsbereiche für Ihre *KI-Strategie*",

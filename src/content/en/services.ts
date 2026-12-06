@@ -59,7 +59,7 @@ export const services = {
   heroLabel: "Our services",
   heroTitle: "Strategy, consultancy and implementation for the *AI era*",
   heroDescription:
-    "Three service areas that support management teams in setting the direction, managing risks and developing AI initiatives from concept to organisational capability. With transparent pricing, the option of accredited professional development — and specialist experience in the NPO, social and public sectors.",
+    "Three service areas that support management teams in setting the direction, managing risks and developing AI initiatives from concept to organisational capability. With transparent pricing, the option of accredited professional development — and specialist experience in the NPO, social and public sectors, as well as for SMEs.",
   overview: {
     label: "What we do",
     heading: "Three areas of focus for your *AI strategy*",

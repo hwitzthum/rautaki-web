@@ -74,7 +74,7 @@ export const home = {
       },
       {
         title: "At home, where impact matters",
-        body: "Swiss NPOs, associations, the social and public sectors: we know organisations where every franc must be justified twice over — and where AI is still expected to make a difference.",
+        body: "Swiss NPOs, associations, the social and public sectors: we know organisations where every franc must be justified twice over — and where AI is still expected to make a difference. We take SMEs along the same path.",
       },
     ],
   },
