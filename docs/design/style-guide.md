@@ -63,7 +63,7 @@ Tagline: *Strategy · Advisory · Growth* — DM Sans, 11px, `letter-spacing: 0.
 | `--color-bg-cream` | `#F4F2EE` | Cream | Default page/section background |
 | `--color-bg-light` | `#FAFAFA` | White | Clean sections, email body, cards on light |
 | `--color-bg-warm` | `#E8E5DF` | Warm Grey | Social card section, secondary alternates |
-| `--color-text-secondary` | `#9A9590` | Mid Grey | Meta, captions, muted body text |
+| `--color-text-secondary` | `#6B6661` | Mid Grey Deep | Meta, captions, muted body text |
 
 ### Canonical colour combinations
 
